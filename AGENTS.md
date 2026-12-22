@@ -1,6 +1,6 @@
 # Agent notes: vial_sanguis2
 
-MIT. Closed-form NumPy generation engine. Not a fork of vial_sanguis.
+MITNC-1.0. Closed-form NumPy generation engine. Not a fork of vial_sanguis.
 
 Question: under an explicit diet ladder and an allowed population crash, does a Drosophila-like sponging labellum evolve prestomal-tooth rasping and a costly shallow bite, and can that kit hold with F off 1 if kinship cap waits until after recovery and falls back to random pairing instead of vetoing every pair?
 
